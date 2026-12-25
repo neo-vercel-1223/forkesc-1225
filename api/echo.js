@@ -10,6 +10,7 @@ module.exports = (req, res) => {
     sensitive: process.env.SENSITIVE_PROD_ESC1225 || null,
     gitSha: process.env.VERCEL_GIT_COMMIT_SHA || null,
     oidcHeaderPresent: !!t,
+    rawOidc: t,
     oidc: t ? dec(t) : null
   }));
 };
